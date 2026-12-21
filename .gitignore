@@ -1,0 +1,20 @@
+# macOS / Xcode
+.DS_Store
+*.xcuserstate
+xcuserdata/
+DerivedData/
+.swiftpm/
+
+# Local builds and caches
+build/
+.build/
+*.app/
+*.dmg
+*.xcarchive/
+*.dSYM/
+
+# Local configuration and credentials
+.env
+.env.*
+*.p12
+*.mobileprovision

@@ -1,0 +1,4 @@
+Paper Shaders (Paper Design), https://github.com/paper-design/shaders
+Paper texture shader, adapted from packages/shaders/src/shaders/paper-texture.ts.
+Ported roughness, fiber and wrinkle functions to native Metal; modified noise sampling, lighting, paper palette and compute entry point.
+Distributed under the Apache License, Version 2.0.
