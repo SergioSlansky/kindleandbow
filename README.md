@@ -7,10 +7,11 @@
 <p align="center"><strong>More giving. Less guessing.</strong></p>
 <p align="center">A little Christmas gift planner for Mac.</p>
 <p align="center">
-  <a href="#install-silver--pine">Install for macOS</a> ·
+  <a href="https://github.com/SergioSlansky/kindleandbow/releases/download/v1.9.3/Silver-and-Pine-1.9.3.dmg"><strong>Download for macOS</strong></a> ·
   <a href="#a-little-joy-in-the-details">Explore the app</a> ·
   <a href="#for-developers">Source &amp; credits</a>
 </p>
+<p align="center">macOS 14+ · Apple Silicon &amp; Intel · Free to download</p>
 
 ---
 
@@ -56,49 +57,45 @@ Your list stays on your Mac. No account, no backend, and no cloud sync — just 
 
 ## Install Silver + Pine
 
-Silver + Pine is currently distributed as source code. You can build and run it on your own Mac in a few minutes.
+A little more magic is just a download away. No developer tools required.
 
-**What you'll need:** macOS 14 Sonoma or later, Xcode Command Line Tools, and an internet connection to clone the repository. No additional packages or subscriptions are required.
+### [Download Silver + Pine v1.9.3 for macOS](https://github.com/SergioSlansky/kindleandbow/releases/download/v1.9.3/Silver-and-Pine-1.9.3.dmg)
 
-### 1. Install the developer tools
+**Requires:** macOS 14 Sonoma or later. One universal installer for Apple Silicon and Intel Macs.
 
-If you haven't already installed the Xcode Command Line Tools, open Terminal and run:
+1. Download the DMG using the link above.
+2. Open the downloaded disk image.
+3. Drag **Silver + Pine.app** into your **Applications** folder.
+4. Open Silver + Pine from Applications and start your list.
+
+> **Early release:** This app is ad hoc signed, but not yet notarized by Apple. macOS may warn about or block it on first launch. You can also build the app locally from source using the instructions below.
+
+[View release notes and checksum](https://github.com/SergioSlansky/kindleandbow/releases/latest)
+
+## For developers
+
+Silver + Pine is built in SwiftUI, with a Metal-rendered paper texture and bundled artwork and typography.
+
+### Build from source
+
+You'll need macOS 14 or later and the Xcode Command Line Tools. If the tools aren't installed, run:
 
 ```sh
 xcode-select --install
 ```
 
-Wait for the installation to finish before continuing.
-
-### 2. Download and build
-
-In Terminal, run:
+Then clone the repository, build, and open the app:
 
 ```sh
 git clone https://github.com/SergioSlansky/kindleandbow.git
 cd kindleandbow
 ./scripts/build.sh
-```
-
-The build uses your installed macOS SDK and creates an app for your Mac's architecture. If you have multiple SDKs installed, set `SDKROOT` to the path of a compatible SDK before building.
-
-### 3. Open the app
-
-```sh
 open "build/Silver + Pine.app"
 ```
 
-To keep the app in your Applications folder, reveal the build in Finder and drag **Silver + Pine.app** into Applications:
+The build uses your installed macOS SDK and creates an app for your Mac's architecture. If you have multiple SDKs installed, set `SDKROOT` to the path of a compatible SDK before building. The locally built app is ad hoc signed and not notarized.
 
-```sh
-open build
-```
-
-The locally built app is ad hoc signed and not notarized. There is not currently a signed public installer or App Store release.
-
-## For developers
-
-Silver + Pine is built in SwiftUI, with a Metal-rendered paper texture and bundled artwork and typography.
+### Tests
 
 Run the model tests with:
 
